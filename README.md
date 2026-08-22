@@ -170,4 +170,4 @@ Do not add files only to make the repository look more complete.
 
 ## License
 
-No license has been selected yet. Choose and add an explicit license before publishing the repository for reuse or contribution.
+Licensed under the [MIT License](LICENSE). Copyright (c) 2026 shubaomi.
