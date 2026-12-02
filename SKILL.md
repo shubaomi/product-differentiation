@@ -16,7 +16,7 @@ Before proposing directions:
 - Inspect the real product, workflow, assets, constraints, and existing evidence when available.
 - Define the target user, triggering situation, current workaround, desired outcome, consequence of inaction, geography, and plausible payer.
 - Map direct, indirect, and default alternatives, including free tools and doing nothing. Use current primary sources for drift-prone competitor capabilities and prices.
-- Separate verified facts, reasonable inferences, hypotheses, and unknowns. Do not convert market claims, compliments, downloads, or social engagement into proof of willingness to pay.
+- Say which observations the user supplied, which claims you checked against a primary source, and which are still assumptions. One response can have several causes. With a creator's existing audience, distinguish interest in the work, support for its maker, and a need the respondent has in their own life. These motives can coexist.
 
 If a missing user choice would materially change the market, experience, cost, or risk, surface it as an approval gate. Otherwise state a bounded assumption and continue.
 
@@ -81,11 +81,11 @@ Identify the payer, purchase trigger, recurring value, and credible price refere
 - High-touch accountability or expert service may validate willingness to pay before automation, but its labor and margin must remain explicit.
 - Low-price consumer subscriptions require a plausible distribution path and enough paying users to reach the revenue target.
 
-Do not infer willingness to pay from feature interest. Prefer prepayment, paid pilots, renewal, referrals, repeated use, or costly existing workarounds.
+Repeated use supports a recurring job. A costly workaround identifies a step worth improving. Payment supports the particular offer purchased: check what the buyer committed to and what work the seller promised. Carry only that evidence into the next decision. Treat revenue as a goal when it matters to the user's choice.
 
 ## Generate and Compare Directions
 
-When the direction is not already approved, propose two or three substantively different options. They must differ in value mechanism, relationship, workflow, or business model—not only in color, wording, mascot, or visual style.
+When choosing a broad product direction, propose two or three substantively different options. They must differ in value mechanism, relationship, workflow, or business model—not only in color, wording, mascot, or visual style.
 
 For each direction, assess:
 
@@ -102,7 +102,9 @@ Include the strongest counterargument and a simpler alternative. Recommend one d
 
 ## Design the Smallest Useful Validation
 
-Test the riskiest assumption before building the full differentiated experience. Appropriate methods include concept cards, interactive prototypes, concierge delivery, Wizard-of-Oz simulations, paid pilots, preorders with clear fulfillment terms, and cohort comparisons.
+For a bounded investment, choose one observation that could change what the user does next week. Start where the evidence ends. If people already repeat a task and do part of it by hand, try changing that step with those people in their next real session. If all you have is a reaction, test the behavior it is supposed to predict. Introduce a second experiment only once its prerequisite is met. Count the developer's delivery time as well as build time.
+
+Match the commitment to the decision. If several motives predict the same “yes” or payment, give participants a meaningful choice in the same trial. Describe what they could do under each explanation (including a way to show support without taking the service), and which results would still be ambiguous. A trial can use a sample or a clearly scoped offer; identify whose permission is needed before collecting, using or sharing anyone's material. Label small-sample cutoffs as proposed decision rules.
 
 Define in advance:
 
@@ -116,7 +118,9 @@ Measure behavior that matches the thesis: activation, repeated use, retention, t
 
 ## Output Contract
 
-Keep the result proportional to the decision, but make these elements explicit:
+For a bounded investment, lead with what to do and defer, the observation behind that choice and the biggest remaining unknown. Give one next action in plain language: who will do what, by when or at what cost, and which outcome justifies continuing, narrowing or stopping. Name the alternative participants use today if known, or one to check. Mention later investments only with the evidence that would justify revisiting them.
+
+For an open positioning decision or major reconstruction, cover:
 
 1. Decision and confidence.
 2. Verified facts, inferences, hypotheses, and unknowns.

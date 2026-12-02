@@ -54,7 +54,9 @@ An early product does not need a permanent moat. It needs a sharp initial wedge 
 
 ## Expected Output
 
-When the direction is still open, the skill asks Codex to produce:
+For a decision about next week's work, expect a recommendation on what to do and what to defer, the evidence behind it, the biggest unknown, and one action with a stopping rule. If people already do the job repeatedly, the next trial can focus on a single step they still handle by hand. Willingness to pay is assessed against the particular offer being considered.
+
+For an open positioning decision or major reconstruction, the skill asks Codex to produce:
 
 1. a decision and confidence level;
 2. verified facts, inferences, hypotheses, and unknowns;
@@ -72,13 +74,16 @@ The conclusion must be explicit: continue, narrow, validate first, or stop.
 
 ```text
 product-differentiation/
+├── evaluations/
+│   └── local-upgrade.zh-CN.md
+├── LICENSE
 ├── README.md
 └── SKILL.md
 ```
 
 `SKILL.md` is the runtime instruction source. `README.md` documents the source repository for human readers and is not required for the skill's reasoning workflow.
 
-No scripts, assets, or reference files are included because the current workflow is self-contained and does not yet require deterministic automation or mode-specific documentation.
+The runtime workflow is self-contained. The evaluation file records simulated requests and responses for human review.
 
 ## Installation
 
@@ -149,9 +154,9 @@ python "$env:USERPROFILE\.codex\skills\.system\skill-creator\scripts\quick_valid
 Current validation status:
 
 - Skill structure and YAML frontmatter: passed.
-- Trigger and exclusion contract checks: passed.
+- An approved spacing change took the short implementation path in the explicit-snapshot test. Automatic skill selection was outside this test.
 - Source-to-global Junction content hash check: passed for the current local installation.
-- Independent behavioral forward-testing across dissimilar products: pending.
+- Local behavioral comparison with five simulated requests, including a held-out coordination task: see the [Chinese evaluation and original responses](evaluations/local-upgrade.zh-CN.md).
 
 The structural validator does not prove that the skill makes good product decisions. Behavioral confidence should come from realistic use on materially different product cases and from observed failure-driven revisions.
 
